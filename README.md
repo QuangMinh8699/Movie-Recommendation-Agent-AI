@@ -81,6 +81,3 @@ Enter your query: exit
 <img width="1690" height="811" alt="image" src="https://github.com/user-attachments/assets/d0ac80ba-df56-4b29-87d0-6d7740890997" />
 
 ---
-
-## 📄 Giấy phép
-Dự án này được phát hành dưới giấy phép **MIT License** – bạn có thể tự do sử dụng và chỉnh sửa.
