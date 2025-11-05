@@ -1,0 +1,28 @@
+@startuml
+title Movie Recommendation Agent - Sequence Diagram
+
+actor User
+participant "Agent" as Agent
+participant "Groq Model" as Groq
+participant "ExaTools" as Exa
+
+User -> Agent: Bắt đầu chương trình
+Agent -> User: Prompt "Enter your query"
+
+loop Vòng lặp đến khi người dùng "exit"
+    User -> Agent: Gửi câu prompt
+    Agent -> Groq: Phân tích câu prompt
+    Groq --> Agent: Response
+
+    Agent -> Exa: Search các bộ phim liên quan
+    Exa --> Agent: Response
+
+    Agent -> Groq: Tạo danh sách các phim được đề xuất
+    Groq --> Agent: Response
+
+    Agent -> User: Response
+end
+
+User -> Agent: Type "exit"
+Agent -> User: Thoát chương trình
+@enduml
